@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif; 
+    background-color: #e0f7fa;      
+}
+
+.titulo {
+    text-align: center;     
+    color: #003366;          
+}
+
+form {
+    background-color: white; 
+    width: 300px;         
+    margin: auto;            
+    padding: 20px;         
+    border: 2px solid black; 
+}
+
+label {
+    font-weight: bold;      
+    font-size: 14px;         
+}
+
+#tarea {
+    background-color: #fff8dc; 
+    border: 1px dashed orange; 
+    width: 90%;
+}
+
+input[type="submit"] {
+    background-color: blue; 
+    color: white;           
+    border: none;      
+    padding: 10px;          
+    width: 100%;
+    font-size: 16px;
+}
